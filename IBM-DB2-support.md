@@ -1,7 +1,6 @@
-Lets say this are the tables:
+Lets say this are the tables imported in Jam.py:
 ```
 db2 list tables for all |grep WEB
-FAVORITE_WEBREPORTS             DBO             T     2015-12-22-09.13.38.239532
 WEBREPORTS                      DBO             T     2015-12-22-09.13.38.088070
 WEBREPORTS_FILES                DBO             T     2015-12-22-09.13.38.397378
 ```
@@ -23,14 +22,13 @@ db2 "create alias webreports for dbo.webreports"
 db2 list tables for all |grep WEB
 WEBREPORTS                      DB2INST1        A     2024-09-12-12.05.02.042117
 WEBREPORTS_FILES                DB2INST1        A     2024-09-12-13.21.30.675683
-FAVORITE_WEBREPORTS             DBO             T     2015-12-22-09.13.38.239532
 WEBREPORTS                      DBO             T     2015-12-22-09.13.38.088070
 WEBREPORTS_FILES                DBO             T     2015-12-22-09.13.38.397378
 ```
 
 At this stage I have no idea how else to solve this problem :(
 
-After creating the alias Jam will happily present the page:
+After creating the alias, Jam will happily present the page:
 
 ![IBMdb2](https://github.com/user-attachments/assets/de746b65-2e8b-4d35-a787-22f52a7d9632)
 
