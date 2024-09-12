@@ -1,4 +1,9 @@
 Lets say this are the tables imported in Jam.py:
+
+![IBMdb_03](https://github.com/user-attachments/assets/6c4e3cc4-a86c-4c37-830c-795ce1e7959d)
+
+
+
 ```
 db2 list tables for all |grep WEB
 WEBREPORTS                      DBO             T     2015-12-22-09.13.38.088070
