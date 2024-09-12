@@ -11,7 +11,9 @@ and we are connecting with DB2INST1 user (or any other user, note the DBO above!
 ```
 Traceback (most recent call last):
 ...
-ibm_db_dbi.ProgrammingError: ibm_db_dbi::ProgrammingError: Statement Execute Failed: [IBM][CLI Driver][DB2/LINUXX8664] SQL0204N  "DB2INST1.webreports" is an undefined name.  SQLSTATE=42704 SQLCODE=-204
+ibm_db_dbi.ProgrammingError: ibm_db_dbi::ProgrammingError: 
+Statement Execute Failed: [IBM][CLI Driver][DB2/LINUXX8664] SQL0204N  
+"DB2INST1.webreports" is an undefined name.  SQLSTATE=42704 SQLCODE=-204
 ...
 ```
 
@@ -27,3 +29,8 @@ WEBREPORTS_FILES                DBO             T     2015-12-22-09.13.38.397378
 ```
 
 At this stage I have no idea how else to solve this problem :(
+
+After creating the alias Jam will happily present the page:
+
+![IBMdb2](https://github.com/user-attachments/assets/de746b65-2e8b-4d35-a787-22f52a7d9632)
+
