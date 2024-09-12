@@ -6,7 +6,7 @@ WEBREPORTS                      DBO             T     2015-12-22-09.13.38.088070
 WEBREPORTS_FILES                DBO             T     2015-12-22-09.13.38.397378
 ```
 
-and we are connecting with DB2INST1 user. The Python ibm_db driver will report:
+and we are connecting with DB2INST1 user (or any other user, note the DBO above!). The Python ibm_db driver will report:
 
 ```
 Traceback (most recent call last):
