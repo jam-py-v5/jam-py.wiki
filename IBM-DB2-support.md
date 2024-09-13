@@ -37,3 +37,8 @@ After creating the alias, Jam will happily present the page:
 
 ![IBMdb2](https://github.com/user-attachments/assets/de746b65-2e8b-4d35-a787-22f52a7d9632)
 
+
+**Instead of creating the aliases, we could use the SCHEMA_NAME, however, this would need expanding **
+**the database connection form with a Schema Name.**
+
+Not sure if this is worth doing, since no one ever asked for IBM DB2 support. 
