@@ -1,3 +1,13 @@
+This is the file for table aliases. If expanding the DB connection details with Schema Name, 
+the line:  
+```
+    result = 'SELECT %s FROM %s' % (start, end)
+```
+should be modified with, ie:
+```
+    result = 'SELECT %s FROM %s.%s' % (start, schema, end)
+```
+
 ```
 import ibm_db
 import ibm_db_dbi
@@ -64,7 +74,7 @@ def get_select(query, fields_clause, from_clause, where_clause, group_clause, or
     end = ''.join([from_clause, where_clause, group_clause, order_clause])
     offset = query['__offset']
     limit = query['__limit']
-    result = 'SELECT %s FROM ADM.%s' % (start, end)
+    result = 'SELECT %s FROM %s' % (start, end)
     if limit:
         result += ' LIMIT %d, %d' % (offset, limit)
     return result
