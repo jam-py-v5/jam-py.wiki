@@ -24,6 +24,10 @@ Complete design of Application Builder web page is defined in the ``index.html``
 
 Here, we can see the ``template`` name for any parts of Builder application. 
 
-More importantly, we see the ``Client Module`` and ``Server Module``, where all code is defined.
+Code Modules
+============
+
+More importantly, we see the ``Client Module`` and ``Server Module`` for any application part, where all code is defined.
 
 This is the starting point of modifying the Application Builder.
+
