@@ -1,7 +1,8 @@
 =====================================
 Entry point for modifying Jam.py core
 =====================================
-Regardless of using the Jam.py v5 or v7, the ``entry point`` for modifying the core code is the Application Builder.
+
+Regardless of using the Jam.py v5 or v7, the ``entry point`` for modifying the Jam.py core code is the Application Builder.
 The Builder resides within the source jam/builder folder and it is started as usual with:
 
 .. code-block:: console
@@ -21,7 +22,8 @@ index.html
 
 Complete design of Application Builder web page is defined in the ``index.html`` file. 
 
-Here, we can see the ``template``name for any parts of Builder application. 
+Here, we can see the ``template`` name for any parts of Builder application. 
 
 More importantly, we see the ``Client Module`` and ``Server Module``, where all code is defined.
 
+This is the starting point of modifying the Application Builder.
